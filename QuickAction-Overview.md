@@ -10,7 +10,7 @@ CyberCAT sets up some predefined variables that can be used in your script. Note
 The accessible types of the scripts are limited so that QuickActions have a limited scope of what they can do.
 The following types are accesible:
 - All types of [CyberCAT.Core](https://github.com/WolvenKit/CyberCAT/tree/main/CyberCAT.Core)
-	- Note that some types need to be cast to their correct type see [casting]()
+	- Note that some types need to be cast to their correct type see [casting](https://github.com/WolvenKit/CyberCAT/wiki/Casting-in-QuickActions)
 - Enumerable
 	- Gives Access to some Enumerable Extensions
 	- is limited as only some extensions can be called without error from JS
