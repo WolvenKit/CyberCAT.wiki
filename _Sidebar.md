@@ -2,4 +2,5 @@
 * [QuickActions](https://github.com/WolvenKit/CyberCAT/wiki/QuickActions)
   * [QuickAction Overview](https://github.com/WolvenKit/CyberCAT/wiki/QuickAction-Overview)
   * [Setup](https://github.com/WolvenKit/CyberCAT/wiki/QuickActions-Setup)
+  * [Writing your first QuickAction](https://github.com/WolvenKit/CyberCAT/wiki/Writing-your-first-QuickAction)
   * [Casting](https://github.com/WolvenKit/CyberCAT/wiki/Casting-in-QuickActions)
