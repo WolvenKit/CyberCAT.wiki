@@ -25,7 +25,7 @@ Get the first Item that has the name "Items.money"
 ```js 
 var eddies = subInventory.Items.where(i => i.ItemTdbId.Name == "Items.money").FirstOrDefault();
 ```
-## Cast the Data of the item
+## Cast the data of the item
 The data of the of the item needs to be [cast](https://github.com/WolvenKit/CyberCAT/wiki/Casting-in-QuickActions) into the correct type or else it will only be represented as a string and properties cant be accessed:
 ```js 
 var typedEddieData = host.cast(lib.CyberCAT.Core.Classes.NodeRepresentations.ItemData.SimpleItemData, eddies.Data);
