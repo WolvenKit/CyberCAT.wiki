@@ -1,1 +1,1 @@
-To explain how to write your first QuickAction we will create a QuickAction that adds medkits
+To explain how to write your first QuickAction we look at the "Add10KEddies" QuickAction
