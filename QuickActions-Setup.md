@@ -17,4 +17,4 @@ Note that "Icon" and "Arguments" are unused right now and should not be changed.
 
 After editing the "definition.json" file open the "script.js" file and add your code.
 
-To get started on writing your actual code see [Writing your first QuickAction]()
+To get started on writing your actual code see [Writing your first QuickAction](https://github.com/WolvenKit/CyberCAT/wiki/Writing-your-first-QuickAction)
